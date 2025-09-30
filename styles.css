@@ -1,0 +1,149 @@
+
+body {
+    background-color: #000000;
+    color: #02220c;
+    font-family: "Zalando Sans", sans-serif;
+}
+
+.fancy{
+    font-style: italic;
+    font-weight: 100;
+    font-family: ;
+}
+
+
+
+a{
+    color: #5aa127;
+    
+
+}
+
+main{
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+/* Header */
+h1{
+    padding: 40px;
+    text-align: left;
+    background-color: #acda99;
+    border-radius: 10px;
+    color: #769c6c;
+    font-size: 70px;
+    font-weight: 650;
+    line-height: 95%;
+    letter-spacing: -4px;
+    word-wrap: break-word;
+    margin: top 20px;
+}
+
+h2{
+    background-color: #8aa356fd;
+    padding: 15px;
+    border-radius: 15px;
+    font-size: x-large;
+    max-width: fit-content ;
+}
+h3{
+    background-color: #7da174;
+    padding: 10px;
+    border-radius: 15px;
+    max-width: fit-content;
+
+}
+
+h4{
+    background-color: #97c78b;
+    padding: 8px;
+    border-radius: 15px;
+    max-width: fit-content ;
+}
+
+ul{
+    background-color: #aeec9f;
+    padding: 40px;
+    border-radius: 75px;
+    max-width: fit-content;
+   
+}
+/* Top navigation bar */
+.navbar {
+    display: flex;
+    background-color: #81a977;
+}
+
+/* Navigation bar links */
+.navbar a {
+    color: white;
+    padding: 14px 20px;
+    text-decoration: none;
+    text-align: center;
+}
+
+/* Change color on hover */
+.navbar a:hover {
+    background-color: #afe2b1;
+    color: black;
+}
+div.flex-container{
+    display: flex;
+    flex-direction: row;
+    text-align:left;
+    column-gap: 20px;
+    column-width: auto;
+    align-items:first baseline;
+    
+}
+div.flex-conatiner{
+    margin: 3%;
+}
+@media screen and (max-width: 300px) {
+    div.flex-container{
+        flex-direction: column;
+    }
+    
+}
+/* Column container */
+.row {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+
+/* Sidebar / left column */
+.side {
+    flex: 70%;
+    background-color: #000000;
+    padding: 15px ;
+
+}
+/* Main column */
+.main {
+    flex: 70%;
+    background-color: #acda99;
+    padding: 20px;
+}
+
+/* Image */
+.img {
+    background-image: url(ad\ im.png);
+    width: 100%;
+    height: auto;
+}
+
+/* Footer */
+footer {
+    background-color: #769c6c;
+    padding: 20px;
+    text-align: left;
+    flex: 70%;
+}
+
+/* Responsive layout - when the screen is less than 700px wide, stacks the two columns */
+@media screen and (max-width: 700px) {
+    .row, .navbar {
+        flex-direction: column;
+    }
+}
